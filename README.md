@@ -1,6 +1,6 @@
-<div>
-
-<img src="./gif_ariana.gif" width="250" alt="gif" />
+<p align="center">
+  <img src="./gif_ariana.gif" width="100%" alt="banner" />
+</p>
 
 ## ˚₊· ♡ Holi !! soy Clauu
 
@@ -10,8 +10,6 @@
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-claudia--ruiz--garcia-F4B8C8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/claudia-ruiz-garcia/)
-
-</div>
 
 ---
 
@@ -59,8 +57,6 @@ Soy Clau (de nuevo). Me cuesta definirme a mí y a mi carrera sin enrollarme por
 
 *Thank uuu por pasarte por aquí* ˚₊· ♡
 
-<br>
-
-<img src="./gif_lana.gif" width="250" alt="gif" />
-
-</div>
+<p align="center">
+  <img src="./gif_lana.gif" width="100%" alt="gif" />
+</p>
