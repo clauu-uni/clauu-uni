@@ -1,7 +1,7 @@
 ## ˚₊· ♡ Holi !! soy Clauu
 
-#### Estudiante de 2.º de Inteligencia Artificial en la UPV · Valencia ˙⟡  
-*Miembro de ACM UPV Chapter, CPUPV y Sigma Data Club*
+#### Estudiante de 2.º de Inteligencia Artificial en la UPV !! · Valencia ˙⟡  
+*Miembro de ACM UPV Chapter, CP UPV y Sigma Data Club*
 
 <br>
 
@@ -47,10 +47,10 @@ Soy Clau (de nuevo). Me cuesta definirme a mí y a mi carrera sin enrollarme por
 
 | Proyecto | Resumen | Stack |
 | :--- | :--- | :--- |
-| **[AutentiX](https://github.com/clauu-uni/x-bot-detector)** | Detector de bots en X desarrollado para Proyecto 1, donde sacamos un 10 y Matrícula de Honor 🎓. Combina modelos GAM con una API en tiempo real, un dashboard B2B y una extensión de Chrome. | `Python` `R` `FastAPI` `Streamlit` |
+| **[AutentiX](https://github.com/clauu-uni/x-bot-detector)** | Detector de bots en X desarrollado para Proyecto 1. Combina modelos GAM con una API en tiempo real, un dashboard B2B y una extensión de Chrome. | `Python` `R` `FastAPI` `Streamlit` |
 | **[Steppy](https://github.com/clauu-uni/steppy-accessible-public-services)** | Creado para el Sopra Steria Challenge '26. Es una extensión *accessibility-first* que guía paso a paso en trámites públicos complejos y protege contra posibles estafas. | `React` `TypeScript` `Tailwind` |
-| **[First to know](https://github.com/MihailStankevich/CDTM_team5)** | Desarrollado en el CDTM Valencia Hacks '26. Asistente para asesores financieros que prioriza noticias y eventos de vida de sus clientes mediante un modelo matemático propio. | `Next.js` `TypeScript` `OpenAI API` |
-| **[Cómo Voto](https://github.com/barracafh/build-como-voto-b)** | Proyecto de la Barraca Build Night. Web interactiva para entender cómo votar sin líos: modalidades, ley d'Hondt, aclaración de bulos y un chatbot para resolver dudas. | `Web` `Chatbot` |
+| **[First to know](https://github.com/MihailStankevich/CDTM_team5)** | Desarrollado en el CDTM Valencia Hacks '26. Asistente para asesores financieros para poder compaginar más cómodamente sus diferentes clientes, donde se priorizan noticias y eventos de vida de sus clientes mediante un modelo matemático propio. | `Next.js` `TypeScript` `OpenAI API` |
+| **[Cómo Voto](https://github.com/barracafh/build-como-voto-b)** | Proyecto de la Barraca Build Night. Web interactiva para entender cómo votar: modalidades, ley d'Hondt, aclaración de bulos y un chatbot para resolver dudas. | `Web` `Chatbot` |
 | **Predicción de likes en tweets** | Estudio estadístico para MRG enfocado en predecir el impacto de publicaciones de Trump mediante validación temporal *out-of-time*, comparando GLMM, Lasso y GAM Penalizado. | `R` `GAM` `GLMM` `Lasso` |
 
 ---
