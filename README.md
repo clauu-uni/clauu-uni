@@ -1,6 +1,6 @@
 <div>
 
-<img src="./arriba.gif" width="250" alt="gif" />
+<img src="./gif_ariana.gif" width="250" alt="gif" />
 
 ## ˚₊· ♡ Holi !! soy Clauu
 
@@ -61,6 +61,6 @@ Soy Clau (de nuevo). Me cuesta definirme a mí y a mi carrera sin enrollarme por
 
 <br>
 
-<img src="./abajo.gif" width="250" alt="gif" />
+<img src="./gif_lana.gif" width="250" alt="gif" />
 
 </div>
