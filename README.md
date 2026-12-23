@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./gif_ariana_1.gif" width="100%" alt="banner" />
-</p>
-
 ## ˚₊· ♡ Holi !! soy Clauu
 
 #### Estudiante de 2.º de Inteligencia Artificial en la UPV · Valencia ˙⟡  
@@ -10,6 +6,12 @@
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-claudia--ruiz--garcia-F4B8C8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/claudia-ruiz-garcia/)
+
+<br>
+
+<p align="center">
+  <img src="./gif_ariana_1.gif" width="100%" alt="banner" />
+</p>
 
 ---
 
