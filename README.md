@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./gif_ariana.gif" width="100%" alt="banner" />
+  <img src="./gif_ariana_1.gif" width="100%" alt="banner" />
 </p>
 
 ## ˚₊· ♡ Holi !! soy Clauu
