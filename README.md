@@ -15,7 +15,7 @@
 
 ---
 
-### ꒰ა Sobre mí ໒꒱
+### ♡ Sobre mí 
 
 Soy Clau (de nuevo). Me cuesta definirme a mí y a mi carrera sin enrollarme porque me he metido en todos los ámbitos que puedas imaginar. Si algo requiere crear, confía en que me voy a querer involucrar y dar mi 100%.
 
@@ -24,7 +24,7 @@ Soy Clau (de nuevo). Me cuesta definirme a mí y a mi carrera sin enrollarme por
 
 ---
 
-### ⋆˙⟡ Cajita de Herramientas
+### ⋆˙⟡ Tool Box
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-F7CAD0?style=for-the-badge&logo=python&logoColor=4A4A4A" />
