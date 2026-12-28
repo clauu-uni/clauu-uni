@@ -15,15 +15,6 @@
 
 ---
 
-### ♡ Sobre mí 
-
-Soy Clau (de nuevo). Me cuesta definirme a mí y a mi carrera sin enrollarme porque me he metido en todos los ámbitos que puedas imaginar. Si algo requiere crear, confía en que me voy a querer involucrar y dar mi 100%.
-
-- **Ahora mismo:** cursando 2.º de IA en la UPV (aprendizaje automático, modelos y mil cosas más).
-- **Cositas que he hecho:** análisis de patrones en internet (bots e influencia de figuras públicas), optimización de inventario y consumo energético en plantas industriales, extensiones para ayudar a personas con dificultades en herramientas digitales... un sinfín de cosas. Soy la Barbie de GitHub.
-
----
-
 ### ⋆˙⟡ Tool Box
 
 <p align="left">
