@@ -15,6 +15,20 @@
 
 ---
 
+### ✩°｡ Proyectitos Destacados
+
+> *Por si quieres bichear las movidas en las que me he ido metiendo ;)*
+
+| Proyecto | Resumen | Stack |
+| :--- | :--- | :--- |
+| **[AutentiX](https://github.com/clauu-uni/x-bot-detector)** | Detector de bots en X desarrollado para Proyecto 1. Combina modelos GAM con una API en tiempo real, un dashboard B2B y una extensión de Chrome. | `Python` `R` `FastAPI` `Streamlit` |
+| **[Steppy](https://github.com/clauu-uni/steppy-accessible-public-services)** | Creado para el Sopra Steria Challenge '26. Es una extensión *accessibility-first* que guía paso a paso en trámites públicos complejos y protege contra posibles estafas. | `React` `TypeScript` `Tailwind` |
+| **[First to know](https://github.com/MihailStankevich/CDTM_team5)** | Desarrollado en el CDTM Valencia Hacks '26. Asistente para asesores financieros para poder compaginar más cómodamente sus diferentes clientes, donde se priorizan noticias y eventos de vida de sus clientes mediante un modelo matemático propio. | `Next.js` `TypeScript` `OpenAI API` |
+| **[Cómo Voto](https://github.com/barracafh/build-como-voto-b)** | Proyecto de la Barraca Build Night. Web interactiva para entender cómo votar: modalidades, ley d'Hondt, aclaración de bulos y un chatbot para resolver dudas. | `Web` `Chatbot` |
+| **Predicción de likes en tweets** | Estudio estadístico para MRG enfocado en predecir el impacto de publicaciones de Trump mediante validación temporal *out-of-time*, comparando GLMM, Lasso y GAM Penalizado. | `R` `GAM` `GLMM` `Lasso` |
+
+---
+
 ### ⋆˙⟡ Tool Box
 
 <p align="left">
@@ -32,19 +46,6 @@
 
 ---
 
-### ✩°｡ Proyectitos Destacados
-
-> *Por si quieres bichear las movidas en las que me he ido metiendo ;)*
-
-| Proyecto | Resumen | Stack |
-| :--- | :--- | :--- |
-| **[AutentiX](https://github.com/clauu-uni/x-bot-detector)** | Detector de bots en X desarrollado para Proyecto 1. Combina modelos GAM con una API en tiempo real, un dashboard B2B y una extensión de Chrome. | `Python` `R` `FastAPI` `Streamlit` |
-| **[Steppy](https://github.com/clauu-uni/steppy-accessible-public-services)** | Creado para el Sopra Steria Challenge '26. Es una extensión *accessibility-first* que guía paso a paso en trámites públicos complejos y protege contra posibles estafas. | `React` `TypeScript` `Tailwind` |
-| **[First to know](https://github.com/MihailStankevich/CDTM_team5)** | Desarrollado en el CDTM Valencia Hacks '26. Asistente para asesores financieros para poder compaginar más cómodamente sus diferentes clientes, donde se priorizan noticias y eventos de vida de sus clientes mediante un modelo matemático propio. | `Next.js` `TypeScript` `OpenAI API` |
-| **[Cómo Voto](https://github.com/barracafh/build-como-voto-b)** | Proyecto de la Barraca Build Night. Web interactiva para entender cómo votar: modalidades, ley d'Hondt, aclaración de bulos y un chatbot para resolver dudas. | `Web` `Chatbot` |
-| **Predicción de likes en tweets** | Estudio estadístico para MRG enfocado en predecir el impacto de publicaciones de Trump mediante validación temporal *out-of-time*, comparando GLMM, Lasso y GAM Penalizado. | `R` `GAM` `GLMM` `Lasso` |
-
----
 
 <div>
 
