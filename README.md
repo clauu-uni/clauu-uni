@@ -49,7 +49,7 @@
 
 <div>
 
-*Thank uuu por pasarte por aquí* ˚₊· ♡
+#### *Thank uuu por pasarte por aquí* ˚₊· ♡
 
 <p align="center">
   <img src="./gif_lana.gif" width="100%" alt="gif" />
